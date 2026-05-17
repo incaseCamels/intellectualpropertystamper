@@ -1,0 +1,7 @@
+﻿keys/manifest_signing_key.pem
+*.pem
+!keys/manifest_signing_pub.pem
+keys/
+*.pem_revoked
+__pycache__/
+*.pyc
