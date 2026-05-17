@@ -1,0 +1,2 @@
+# intellectualpropertystamper
+Stamp your hashes
